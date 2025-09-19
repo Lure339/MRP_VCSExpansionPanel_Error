@@ -1,0 +1,46 @@
+{
+  "name": "repro",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "prepublishOnly": "vcmplugin build",
+    "build": "vcmplugin build",
+    "bundle": "vcmplugin bundle",
+    "start": "vcmplugin serve",
+    "preview": "vcmplugin preview",
+    "buildStagingApp": "vcmplugin buildStagingApp"
+  },
+  "author": "",
+  "license": "",
+  "keywords": [
+    "vcmap",
+    "plugin"
+  ],
+  "files": [
+    "src/",
+    "dist/",
+    "plugin-assets/",
+    "README.md"
+  ],
+  "exports": {
+    ".": "src/index.js",
+    "./dist": "./dist/index.js"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  },
+  "peerDependencies": {
+    "@vcmap-cesium/engine": "^11.0.2",
+    "@vcmap/core": "^6.1.9",
+    "@vcmap/ui": "^6.1.11",
+    "ol": "^10.5.0",
+    "vue": "~3.4.38",
+    "vuetify": "^3.7.19"
+  },
+  "devDependencies": {
+    "@vcmap/plugin-cli": "^4.1.1"
+  },
+  "mapVersion": "^6.1"
+}

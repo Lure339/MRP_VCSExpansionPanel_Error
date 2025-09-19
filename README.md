@@ -1,0 +1,1 @@
+Minimum reproduction VC Map plugin of VCSExpansionPanel useGroup injection error
